@@ -1,4 +1,4 @@
-# future-spit-background-collection
+# future-gel-background-collection
 Gel Mechanizer Wallpaper Pack — Linux, macOS, Windows, Android, iOS & More
 
 A cross-platform visual collection blending fluid gel dynamics, viscous neon reflections, and precision mechanical geometry. Built to scale cleanly from compact mobile screens to ultra-wide desktop displays and tiling window managers.
